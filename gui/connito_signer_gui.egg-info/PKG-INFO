@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: connito-signer-gui
+Version: 1.0.0
+Summary: Connito dashboard login signer — Linux GUI (PySide6)
+Requires-Python: >=3.9
+Requires-Dist: pyside6
+Requires-Dist: substrate-interface>=1.7

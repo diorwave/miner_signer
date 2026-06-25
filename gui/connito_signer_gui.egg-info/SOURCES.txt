@@ -1,0 +1,8 @@
+pyproject.toml
+sign_gui.py
+connito_signer_gui.egg-info/PKG-INFO
+connito_signer_gui.egg-info/SOURCES.txt
+connito_signer_gui.egg-info/dependency_links.txt
+connito_signer_gui.egg-info/entry_points.txt
+connito_signer_gui.egg-info/requires.txt
+connito_signer_gui.egg-info/top_level.txt

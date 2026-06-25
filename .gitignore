@@ -1,0 +1,12 @@
+connito-signer
+connito-signer-gui
+connito-signer.exe
+dist/
+build/
+*.spec
+.buildenv/
+.buildvenv/
+.guienv/
+cli/.buildenv/
+gui/.guienv/
+__pycache__/

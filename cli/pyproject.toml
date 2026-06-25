@@ -1,0 +1,16 @@
+[project]
+name = "connito-signer"
+version = "1.0.0"
+description = "Sign a Connito dashboard login challenge with a btcli hotkey (CLI)"
+requires-python = ">=3.9"
+dependencies = ["substrate-interface>=1.7"]
+
+[project.scripts]
+connito-signer = "connito_signer:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["connito_signer"]

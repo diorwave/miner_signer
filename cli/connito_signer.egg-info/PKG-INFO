@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: connito-signer
+Version: 1.0.0
+Summary: Sign a Connito dashboard login challenge with a btcli hotkey (CLI)
+Requires-Python: >=3.9
+Requires-Dist: substrate-interface>=1.7

@@ -1,0 +1,16 @@
+[project]
+name = "connito-signer-gui"
+version = "1.0.0"
+description = "Connito dashboard login signer — Linux GUI (PySide6)"
+requires-python = ">=3.9"
+dependencies = ["pyside6", "substrate-interface>=1.7"]
+
+[project.scripts]
+connito-signer-gui = "sign_gui:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["sign_gui"]

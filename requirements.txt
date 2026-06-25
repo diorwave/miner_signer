@@ -1,0 +1,2 @@
+substrate-interface>=1.7
+pyinstaller>=6.0

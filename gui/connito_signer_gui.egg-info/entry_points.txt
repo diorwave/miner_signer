@@ -1,0 +1,2 @@
+[console_scripts]
+connito-signer-gui = sign_gui:main
